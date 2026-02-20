@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palette Lab</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Palette Lab</p>
+        <h1>Build color palettes in seconds</h1>
+        <p class="hero-copy">
+          Pick a base color, choose a scheme, and click any swatch to copy its HEX value.
+        </p>
+      </header>
+
+      <section class="controls" aria-label="Palette controls">
+        <label>
+          Base color
+          <input id="baseColor" type="color" value="#3b82f6" />
+        </label>
+
+        <label>
+          Scheme
+          <select id="scheme">
+            <option value="analogous">Analogous</option>
+            <option value="monochrome">Monochrome</option>
+            <option value="complementary">Complementary</option>
+            <option value="triadic">Triadic</option>
+          </select>
+        </label>
+
+        <label>
+          Count <span id="countLabel">6</span>
+          <input id="count" type="range" min="3" max="10" value="6" />
+        </label>
+
+        <button id="randomize" type="button">Random base</button>
+      </section>
+
+      <section class="palette-grid" id="paletteGrid" aria-live="polite"></section>
+      <p class="notice" id="notice">Click a swatch to copy HEX.</p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
